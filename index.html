@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ONST</title>
+<meta name="claude:search" content="A dark, cinematic brand site for ONST, a coaching brand covering training, nutrition and mindset. Oversized condensed headlines, film grain, a scrolling word band, a philosophy statement that lights up as you scroll, a moody photo of the founder in the gym behind the headline, a drag-to-compare before and after transformation slider in colour, and sections that rise into view, ending in buttons to apply or book a call. Black and off-white with a restrained amber accent, like a premium athletic brand or sports documentary site.">
+<meta name="description" content="ONST. Coaching across training, nutrition and mindset, for people ready to do the work and done doing it alone. Your onset starts here.">
+<meta property="og:title" content="ONST: Your onset starts here">
+<meta property="og:image" content="https://onset-coaching.com/hero.jpg">
+<meta property="og:type" content="website">
+<meta property="og:description" content="Coaching across training, nutrition and mindset. For people ready to do the work, and done doing it alone.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.__rv)document.documentElement.classList.remove('js')},3000)</script>
+<style>
+:root{color-scheme:dark;--bg:#080808;--ink:#F0F0ED;--mute:#BDBDB8;--amber:#B9853B;--graphite:#292929;--glass:rgba(240,240,237,.035)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1;margin:0;text-transform:uppercase;letter-spacing:.4px;text-wrap:balance}
+h2{font-size:clamp(42px,6.2vw,88px)}
+p{margin:0}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var(--amber);outline-offset:4px;border-radius:10px}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:clamp(20px,4vw,48px)}
+.sec{padding-block:clamp(80px,11vw,152px)}
+.label{display:inline-flex;align-items:center;gap:12px;font-size:14px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--amber)}
+.sub{color:var(--mute);font-size:clamp(18px,1.6vw,21px);max-width:58ch;text-wrap:pretty}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;border-radius:999px;font-weight:600;text-decoration:none;font-size:17px;transition:transform .25s,background .25s,border-color .25s}
+.btn:hover{transform:translateY(-2px)}
+.solid{background:var(--ink);color:var(--bg)}.solid:hover{background:#fff}
+.line-btn{color:var(--ink);border:1px solid rgba(240,240,237,.25);background:rgba(240,240,237,.04);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}.line-btn:hover{border-color:var(--amber)}
+.btn svg{transition:transform .25s}.btn:hover svg{transform:translateX(3px)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+@media(max-width:480px){.ctas .btn{flex:1 1 100%}}
+.glass{background:var(--glass);border:1px solid var(--graphite);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+html.js .reveal{opacity:0;transform:translateY(32px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.1,1);transition-delay:calc(var(--d,0)*100ms)}
+html.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}html.js .reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+.grain{position:fixed;inset:-50%;width:200%;height:200%;pointer-events:none;z-index:40;opacity:.035;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");animation:grain 1.4s steps(6) infinite}
+@keyframes grain{0%,100%{transform:translate(0,0)}20%{transform:translate(-3%,2%)}40%{transform:translate(2%,-3%)}60%{transform:translate(-2%,-1%)}80%{transform:translate(3%,3%)}}
+.nav{position:fixed;inset:0 0 auto;z-index:30;border-bottom:1px solid transparent;transition:background .4s,border-color .4s}
+.nav.open{background:rgba(8,8,8,.97)!important}
+.nav.on,.nav.open{background:rgba(8,8,8,.72);border-color:rgba(240,240,237,.08);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:76px}
+.mark{font-family:Anton,Impact,sans-serif;font-size:26px;letter-spacing:.3em;color:var(--ink);text-decoration:none}
+.links{display:none;gap:32px}
+.links a{color:var(--mute);text-decoration:none;font-size:15px;font-weight:500;transition:color .2s}.links a:hover{color:var(--ink)}
+.right{display:flex;align-items:center;gap:10px}
+.nav .btn{min-height:44px;padding:0 22px;font-size:15px}
+.menu-btn{width:44px;height:44px;border-radius:999px;border:1px solid rgba(240,240,237,.22);background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.menu-btn span{display:block;width:18px;height:1.5px;background:currentColor;position:relative;transition:background .2s}
+.menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0;width:18px;height:1.5px;background:currentColor;transition:transform .3s}
+.menu-btn span::before{top:-6px}.menu-btn span::after{top:6px}
+.nav.open .menu-btn span{background:transparent}
+.nav.open .menu-btn span::before{transform:translateY(6px) rotate(45deg)}.nav.open .menu-btn span::after{transform:translateY(-6px) rotate(-45deg)}
+.drawer{display:none;border-top:1px solid var(--graphite);padding:8px 0 28px;max-height:calc(100vh - 76px);overflow:auto}
+.dwrap{max-width:1240px;margin:0 auto;padding-inline:clamp(20px,4vw,48px)}
+.nav.open .drawer{display:block}
+.drawer a{display:block;font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-size:34px;line-height:1;padding:16px 0;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--graphite)}
+@media(min-width:960px){.links{display:flex}.menu-btn,.drawer,.nav.open .drawer{display:none}}
+</style>
+<div class="grain" aria-hidden="true"></div>
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="ONST home">ONST</a>
+    <nav class="links" aria-label="Sections">
+      <a href="#founder">Transformation</a><a href="#method">Method</a><a href="#included">What you get</a><a href="#process">Process</a><a href="#faq">FAQ</a>
+    </nav>
+    <div class="right">
+      <a class="btn solid" data-apply href="#apply">Apply</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="drawer"><span></span></button>
+    </div>
+  </div>
+  <div class="drawer" id="drawer"><nav class="dwrap" aria-label="Menu">
+    <a href="#founder">Transformation</a><a href="#method">Method</a><a href="#included">What you get</a><a href="#process">Process</a><a href="#faq">FAQ</a>
+  </nav></div>
+</header>
+
+<style>
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding-block:130px 44px;overflow:hidden;isolation:isolate}
+.hero::before{content:"";position:absolute;width:min(900px,120vw);aspect-ratio:1;left:-30%;bottom:-40%;border-radius:50%;background:radial-gradient(closest-side,rgba(185,133,59,.14),transparent);z-index:-1;animation:drift 18s ease-in-out infinite alternate}
+.hero-img{position:absolute;z-index:-2;top:0;right:0;bottom:0;width:min(52%,800px);overflow:hidden}
+.hero-img img{width:100%;height:110%;object-fit:cover;object-position:50% 34%;display:block;will-change:transform;animation:settle 2.6s cubic-bezier(.2,.7,.1,1) both}
+.hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 0%,rgba(8,8,8,.6) 28%,rgba(8,8,8,.08) 62%,rgba(8,8,8,.3) 100%),linear-gradient(0deg,var(--bg) 0%,transparent 38%),linear-gradient(180deg,rgba(8,8,8,.55) 0%,transparent 22%)}
+@keyframes settle{from{transform:scale(1.12);opacity:0}to{transform:none;opacity:1}}
+@media(max-width:899px){.hero{min-height:0;justify-content:flex-start;padding-top:calc(min(118vw,780px) - 96px)}.hero-img{width:100%;bottom:auto;height:min(118vw,780px)}.hero-img img{object-position:58% 30%}.hero-img::after{background:linear-gradient(0deg,var(--bg) 0%,rgba(8,8,8,.55) 22%,rgba(8,8,8,0) 55%,rgba(8,8,8,.45) 100%)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,var(--bg));z-index:-1}
+@keyframes drift{to{transform:translate(-18%,14%) scale(1.15)}}
+.hero h1{font-size:clamp(60px,13.5vw,214px);line-height:.9;margin-top:26px}
+@media(min-width:900px){.hero h1{font-size:clamp(80px,10.2vw,172px)}.hero .sub{max-width:46ch}}
+@media(min-width:900px) and (max-width:1279px){.hero h1{font-size:9vw}}
+.line{display:block;overflow:hidden;padding-bottom:.04em}
+.line>span{display:block}
+html.js .line>span{transform:translateY(105%);transition:transform 1.2s cubic-bezier(.2,.75,.1,1)}
+html.js .line:nth-child(2)>span{transition-delay:.14s}
+html.js body.go .line>span{transform:none}
+.hero .sub{margin:32px 0}
+.hero-foot{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-top:56px;padding-top:22px;border-top:1px solid var(--graphite);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.cue{display:flex;align-items:center;gap:12px}
+.cue i{display:block;width:1px;height:40px;background:linear-gradient(var(--amber),transparent);background-size:100% 200%;animation:cue 2.2s ease-in-out infinite}
+@keyframes cue{0%{background-position:0 100%}100%{background-position:0 -100%}}
+@media (prefers-reduced-motion:reduce){html.js .line>span{transform:none}}
+</style>
+<main id="top">
+<section class="hero">
+  <div class="hero-img"><img id="heroImg" src="hero.jpg" alt="Ethan, founder of ONST, in the gym" fetchpriority="high"></div>
+  <div class="wrap">
+    <span class="label reveal">Training · Nutrition · Mindset</span>
+    <h1><span class="line"><span>Your onset</span></span><span class="line"><span>starts here.</span></span></h1>
+    <p class="sub reveal" style="--d:3">1:1 coaching for people ready to do the work, and done doing it alone. Built on discipline, consistency and direction, inside the gym and out of it.</p>
+    <div class="ctas reveal" style="--d:4">
+      <a class="btn solid" data-apply href="#apply">Apply now <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn line-btn" href="https://calendly.com/onstcoaching/call">Book a call</a>
+    </div>
+    <div class="hero-foot reveal" style="--d:5"><span>Fully online · Worldwide</span><span class="cue">Scroll<i></i></span></div>
+  </div>
+</section>
+
+<style>
+.marq{overflow:hidden;border-block:1px solid var(--graphite);padding-block:20px}
+.track{display:flex;width:max-content;animation:marq 48s linear infinite}
+.track span,.track b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(26px,3.2vw,42px);text-transform:uppercase;letter-spacing:.04em;padding-right:44px;white-space:nowrap}
+.track span{color:transparent;-webkit-text-stroke:1px rgba(240,240,237,.5)}
+.track span:nth-of-type(3n+2){color:var(--ink);-webkit-text-stroke:0}
+.track b{color:var(--amber)}
+@keyframes marq{to{transform:translateX(-50%)}}
+</style>
+<div class="marq" aria-hidden="true"><div class="track" id="track"></div></div>
+
+<style>
+.man{display:grid;gap:32px;align-items:start}
+@media(min-width:960px){.man{grid-template-columns:240px 1fr;gap:56px}}
+.words{font-weight:600;font-size:clamp(28px,3.6vw,50px);line-height:1.25;letter-spacing:-.02em;max-width:24ch}
+.words span{color:#74746F;transition:color .5s}
+.words span.lit{color:var(--ink)}
+.words span.lit.a{color:var(--amber)}
+</style>
+<section class="sec" id="philosophy">
+  <div class="wrap man">
+    <span class="label reveal">Philosophy</span>
+    <p class="words" id="words">Most people don't need another plan. They need to stop starting over. Progress takes effort, and nobody can do the work for you. But you don't have to figure it out alone.</p>
+  </div>
+</section>
+
+<style>
+.founder{display:grid;gap:48px;align-items:center}
+@media(min-width:960px){.founder{grid-template-columns:1fr 1fr;gap:72px}}
+.quote{font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-size:clamp(34px,4.2vw,62px);line-height:1.04;margin-top:24px;text-wrap:balance}
+.quote em{font-style:normal;color:var(--amber)}
+.founder .sub{margin-top:24px}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:36px;border-top:1px solid var(--graphite)}
+.nums div{padding:20px 12px 0 0}
+.nums div+div{padding-left:16px;border-left:1px solid var(--graphite)}
+.nums b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(44px,5.2vw,72px);line-height:.95}
+.nums span{display:block;color:var(--mute);font-size:15px;margin-top:6px;line-height:1.4}
+.sig{margin-top:28px;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.compare{margin:0;position:relative;aspect-ratio:4/5;border-radius:22px;overflow:hidden;background:#141414;border:1px solid var(--graphite);touch-action:pan-y;cursor:ew-resize;user-select:none;-webkit-user-select:none;--pos:50%}
+.side{position:absolute;inset:0}
+.side img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.side.before{clip-path:inset(0 calc(100% - var(--pos)) 0 0);background:#1B1B1B}
+.side.after{background:#121212}
+.hint{position:absolute;top:50%;transform:translateY(-50%);width:50%;padding:16px;text-align:center;color:#8C8C88;font-size:15px;line-height:1.4}
+.before .hint{left:0}.after .hint{right:0}
+.knob{position:absolute;top:0;bottom:0;left:var(--pos);width:2px;margin-left:-1px;background:var(--ink);pointer-events:none}
+.knob i{position:absolute;top:50%;left:50%;width:52px;height:52px;margin:-26px 0 0 -26px;border-radius:50%;background:var(--ink);display:grid;place-items:center;box-shadow:0 8px 30px rgba(0,0,0,.5)}
+.compare:focus-within .knob i{outline:2px solid var(--amber);outline-offset:3px}
+.ctag{position:absolute;top:16px;padding:7px 14px;border-radius:999px;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;pointer-events:none}
+.ctag.l{left:16px;background:rgba(8,8,8,.75);color:var(--ink)}.ctag.r{right:16px;background:var(--ink);color:var(--bg)}
+.compare input{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.cap{margin-top:14px;color:var(--mute);font-size:15px;text-align:center}
+</style>
+<section class="sec" id="founder" style="padding-top:0">
+  <div class="wrap founder">
+    <div>
+      <span class="label reveal">The transformation</span>
+      <p class="quote reveal" style="--d:1">I didn't find motivation. I found a few things that worked and <em>didn't stop.</em></p>
+      <p class="sub reveal" style="--d:2">I'm Ethan. I lost 38kg over 18 months with no peptides and no shortcuts. Not by cutting out everything I liked, but by getting the fundamentals right and staying with them long enough to work. That's what ONST is built on.</p>
+      <div class="nums reveal" style="--d:3">
+        <div><b data-count="38" data-suffix="kg">38kg</b><span>lost</span></div>
+        <div><b data-count="18">18</b><span>months</span></div>
+        <div><b>0</b><span>peptides or shortcuts</span></div>
+      </div>
+      <p class="sig reveal" style="--d:4">Ethan · Founder, ONST</p>
+    </div>
+    <div class="reveal" style="--d:2">
+      <figure class="compare" id="compare">
+        <div class="side after"><span class="hint">Add your recent photo<br>(after.jpg)</span><img src="after.jpg" alt="Ethan 18 months later, 38kg lighter"></div>
+        <div class="side before"><span class="hint">Add your before photo<br>(before.jpg)</span><img src="before.jpg" alt="Ethan before losing 38kg"></div>
+        <span class="knob" aria-hidden="true"><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#080808" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></i></span>
+        <span class="ctag l">Before</span><span class="ctag r">18 months later</span>
+        <input type="range" id="cmp" min="0" max="100" value="50" aria-label="Compare before and after photos">
+      </figure>
+      <p class="cap">Drag to compare · 38kg, no peptides · Results differ from person to person</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.pillars{display:grid;gap:52px;margin-top:64px}
+@media(min-width:900px){.pillars{grid-template-columns:repeat(3,minmax(0,1fr));gap:44px}}
+.pillar h3{font-size:clamp(46px,5vw,72px)}
+.bar{height:1px;background:var(--graphite);margin:22px 0;position:relative;overflow:hidden}
+.bar::after{content:"";position:absolute;inset:0;background:var(--amber);transform:scaleX(0);transform-origin:left;transition:transform 1.4s cubic-bezier(.2,.7,.1,1) .3s}
+.pillar.in .bar::after,html:not(.js) .bar::after{transform:scaleX(1)}
+.pillar p{color:var(--mute)}
+.pillar p+p{margin-top:16px;color:var(--ink);font-weight:600}
+@media (prefers-reduced-motion:reduce){.bar::after{transform:scaleX(1)}}
+</style>
+<section class="sec" id="method" style="padding-top:0">
+  <div class="wrap">
+    <span class="label reveal">The method</span>
+    <h2 class="reveal" style="--d:1;margin-top:22px">Three parts.<br>One standard.</h2>
+    <div class="pillars">
+      <div class="pillar reveal"><h3>Training</h3><div class="bar"></div><p>A program built around your week, your gym and your level. Every session is in the app, so you walk in knowing what to do and leave stronger than last week.</p><p>Showing up on the days you don't feel like it is the training.</p></div>
+      <div class="pillar reveal" style="--d:1"><h3>Nutrition</h3><div class="bar"></div><p>No food banned for good. We start with a few habits that hold, then you learn to fit in what you love. Similar meals most days, or tracking to eat what you like.</p><p>The habits behind the food matter more than the food.</p></div>
+      <div class="pillar reveal" style="--d:2"><h3>Mindset</h3><div class="bar"></div><p>Not a bonus module at the end. Mindset runs through every week of coaching: the discipline, confidence, consistency and direction that make results last.</p><p>Progress inside the gym starts outside it.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.get{margin-top:56px;border-top:1px solid var(--graphite)}
+.row{display:grid;gap:10px;padding:30px 0;border-bottom:1px solid var(--graphite)}
+@media(min-width:860px){.row{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:56px;align-items:baseline}}
+.row h3{font-size:clamp(28px,3vw,42px);transition:color .3s}
+.row:hover h3{color:var(--amber)}
+.row p{color:var(--mute)}
+</style>
+<section class="sec" id="included" style="padding-top:0">
+  <div class="wrap">
+    <span class="label reveal">What you get</span>
+    <h2 class="reveal" style="--d:1;margin-top:22px">You bring the effort.<br>The rest is covered.</h2>
+    <div class="get" id="get"></div>
+  </div>
+</section>
+
+<style>
+.funds{display:grid;margin-top:60px;border-top:1px solid var(--graphite)}
+.fund{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:20px;padding:26px 0;border-bottom:1px solid var(--graphite)}
+.fund b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(42px,6vw,88px);line-height:.95;text-transform:uppercase;transition:color .4s}
+.fund span{color:var(--mute);font-size:17px;text-align:right;max-width:24ch}
+.fund:hover b{color:var(--amber)}
+@media(min-width:900px){.fund{grid-template-columns:minmax(0,1fr) 300px}}
+@media(max-width:599px){.fund{grid-template-columns:minmax(0,1fr);gap:6px;padding:22px 0}.fund span{text-align:left;max-width:none}}
+</style>
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <span class="label reveal">The fundamentals</span>
+    <h2 class="reveal" style="--d:1;margin-top:22px">Five things.<br>Every week.</h2>
+    <div class="funds" id="funds"></div>
+  </div>
+</section>
+
+<style>
+.steps{display:grid;gap:40px;margin-top:64px;position:relative}
+.steps::before{content:"";position:absolute;left:23px;top:24px;bottom:24px;width:1px;background:var(--amber);transform:scaleY(0);transform-origin:top;transition:transform 2s cubic-bezier(.2,.7,.1,1)}
+@media(min-width:900px){.steps{grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}.steps::before{left:24px;right:24px;top:23px;bottom:auto;width:auto;height:1px;transform:scaleX(0);transform-origin:left}}
+.steps.in::before,html:not(.js) .steps::before{transform:none}
+.pstep{position:relative;padding-left:72px}
+@media(min-width:900px){.pstep{padding-left:0}}
+.node{position:absolute;left:0;top:0;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--bg);border:1px solid var(--graphite);z-index:1}
+@media(min-width:900px){.node{position:relative}}
+.node i{width:10px;height:10px;border-radius:50%;background:var(--amber)}
+.pstep h3{font-size:clamp(28px,2.6vw,36px);margin:0 0 10px}
+@media(min-width:900px){.pstep h3{margin-top:26px}}
+.pstep p{color:var(--mute);font-size:17px}
+@media (prefers-reduced-motion:reduce){.steps::before{transform:none}}
+</style>
+<section class="sec" id="process" style="padding-top:0">
+  <div class="wrap">
+    <span class="label reveal">Process</span>
+    <h2 class="reveal" style="--d:1;margin-top:22px">How it starts.</h2>
+    <div class="steps" id="steps"></div>
+  </div>
+</section>
+
+<style>
+.fit{display:grid;gap:52px;margin-top:60px}
+@media(min-width:860px){.fit{grid-template-columns:repeat(2,minmax(0,1fr));gap:64px}}
+.fit h3{font-size:clamp(30px,3vw,40px)}
+.fit ul{list-style:none;margin:22px 0 0;padding:0}
+.fit li{padding:16px 0;border-top:1px solid var(--graphite)}
+.fit .no li{color:var(--mute)}
+</style>
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <span class="label reveal">Who it's for</span>
+    <div class="fit">
+      <div class="reveal"><h3>Built for</h3><ul>
+        <li>People who keep starting over and are done with it</li>
+        <li>Anyone who knows the gym but can't make results stick</li>
+        <li>Losing your first 10kg without giving up the food you love forever</li>
+        <li>People who want direction, not just a program</li>
+      </ul></div>
+      <div class="reveal no" style="--d:1"><h3>Not for</h3><ul>
+        <li>Quick fixes and six-week shreds</li>
+        <li>Anyone who won't check in honestly</li>
+        <li>People looking for hype instead of work</li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.faq{display:grid;margin-top:52px;max-width:900px;border-top:1px solid var(--graphite)}
+.faq details{border-bottom:1px solid var(--graphite)}
+.faq summary{cursor:pointer;list-style:none;position:relative;padding:26px 48px 26px 0;font-size:clamp(18px,1.6vw,21px);font-weight:600;min-height:44px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before,.faq summary::after{content:"";position:absolute;right:8px;top:50%;width:16px;height:1.5px;background:var(--amber);transition:transform .35s}
+.faq summary::after{transform:rotate(90deg)}
+.faq details[open] summary::after{transform:rotate(0)}
+.faq p{color:var(--mute);padding:0 48px 26px 0;max-width:66ch}
+</style>
+<section class="sec" id="faq" style="padding-top:0">
+  <div class="wrap">
+    <span class="label reveal">Questions</span>
+    <div class="faq" id="faqs"></div>
+  </div>
+</section>
+
+<style>
+.end{position:relative;text-align:center;overflow:hidden;isolation:isolate;border-top:1px solid var(--graphite)}
+.end::before{content:"";position:absolute;left:50%;top:55%;width:min(900px,130vw);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(closest-side,rgba(185,133,59,.16),transparent);z-index:-1;animation:breathe 9s ease-in-out infinite alternate}
+@keyframes breathe{to{transform:translate(-50%,-50%) scale(1.18);opacity:.7}}
+.end h2{font-size:clamp(56px,10.5vw,168px);line-height:.92}
+.end .sub{margin:28px auto 36px}
+.end .ctas{justify-content:center}
+.ways{display:grid;gap:14px;margin:8px auto 0;max-width:940px;text-align:left}
+@media(min-width:760px){.ways{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.way{display:flex;flex-direction:column;justify-content:space-between;gap:16px;min-height:190px;padding:clamp(24px,3vw,36px);border-radius:22px;text-decoration:none;transition:transform .3s,border-color .3s,background .3s}
+.way:hover{transform:translateY(-3px)}
+.way.a{background:var(--ink);color:var(--bg)}.way.a:hover{background:#fff}
+.way.b{color:var(--ink);border:1px solid rgba(240,240,237,.25);background:rgba(240,240,237,.03);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}.way.b:hover{border-color:var(--amber)}
+.way strong{display:flex;justify-content:space-between;align-items:center;gap:16px;font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(34px,3.6vw,50px);line-height:1}
+.way span{font-size:17px;line-height:1.5}
+.way.a span{color:#2E2E2C}.way.b span{color:var(--mute)}
+.way svg{flex:none;transition:transform .3s}.way:hover svg{transform:translateX(4px)}
+.alt{margin-top:22px;color:var(--mute);font-size:16px}
+.alt a{color:var(--ink)}
+footer{border-top:1px solid var(--graphite);padding:30px 0 calc(30px + var(--mb,0px));color:var(--mute);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between;align-items:center}
+footer .mark{font-size:22px}
+footer a{color:var(--ink)}
+footer .notes{flex-basis:100%;display:grid;gap:6px;margin-top:18px;padding-top:18px;border-top:1px solid var(--graphite);font-size:14px;line-height:1.6;color:#8F8F8A;max-width:84ch}
+.mbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;display:flex;gap:8px;padding:8px;border-radius:999px;background:rgba(8,8,8,.75);transform:translateY(150%);transition:transform .4s ease}
+.mbar.show{transform:none}
+.mbar .btn{flex:1;min-height:48px;padding:0 12px;font-size:16px}
+@media(min-width:760px){.mbar{display:none}}
+@media(max-width:759px){:root{--mb:80px}}
+</style>
+<section class="sec end">
+  <div class="wrap">
+    <span class="label reveal">ONST</span>
+    <h2 class="reveal" style="--d:1;margin-top:26px">Your onset<br>starts here.</h2>
+    <p class="sub reveal" style="--d:2">Two ways in. Either way, you'll get a straight answer on whether it's a fit.</p>
+    <div class="ways">
+      <a class="way a reveal" style="--d:3" data-apply href="#apply"><strong>Apply <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></strong><span>Five quick questions, about a minute. Ethan reads every application himself.</span></a>
+      <a class="way b reveal" style="--d:4" href="https://calendly.com/onstcoaching/call"><strong>Book a call <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></strong><span>A short call to talk through your goals. Pick a time that suits you.</span></a>
+    </div>
+    <p class="alt reveal" style="--d:5">Rather message? <a href="https://ig.me/m/onset.coach">DM @onset.coach</a></p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><span class="mark">ONST</span><span>Training · Nutrition · Mindset</span><a href="https://instagram.com/onset.coach">@onset.coach</a>
+  <div class="notes"><p>Privacy: the application collects your first name, Instagram handle, phone number if you add one, and your answers. They go straight to Ethan and are only used to contact you about coaching.</p><p>Results differ from person to person.</p><p>© 2026 ONST</p></div>
+</div></footer>
+<div class="mbar glass" id="mbar">
+  <a class="btn solid" data-apply href="#apply">Apply now</a>
+  <a class="btn line-btn" href="https://calendly.com/onstcoaching/call">Book a call</a>
+</div>
+
+
+<style>
+html.lock{overflow:hidden}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.apply{position:fixed;inset:0;z-index:60;background:var(--bg);display:flex;flex-direction:column;overflow-y:auto;-webkit-overflow-scrolling:touch}
+.apply[hidden]{display:none}
+.ap-top{position:sticky;top:0;z-index:2;background:var(--bg);display:flex;justify-content:space-between;align-items:center;min-height:76px;padding-inline:clamp(20px,4vw,48px)}
+.ap-close{min-height:44px;padding:0 20px;background:none;border:1px solid rgba(240,240,237,.25);border-radius:999px;color:var(--ink);font:600 13px Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+.ap-close:hover{border-color:var(--amber)}
+.ap-bar{height:2px;background:var(--graphite);position:sticky;top:76px;z-index:2}
+.ap-bar i{display:block;height:100%;width:0;background:var(--amber);transition:width .6s cubic-bezier(.2,.7,.1,1)}
+.ap-body{flex:1;width:100%;max-width:760px;margin:0 auto;padding:clamp(36px,8vh,88px) clamp(20px,4vw,48px) 40px}
+.step{display:none}
+.step.on{display:block;animation:stepIn .55s cubic-bezier(.2,.7,.1,1)}
+@keyframes stepIn{from{opacity:0;transform:translateY(20px)}}
+.step h2{font-size:clamp(36px,5.4vw,60px);line-height:1;outline:none}
+.step .q-sub{color:var(--mute);margin-top:16px;max-width:52ch}
+.fields{display:grid;gap:26px;margin-top:36px}
+.field label{display:block;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-bottom:6px}
+.field label span{text-transform:none;letter-spacing:0;font-weight:500}
+.field input,.field textarea{width:100%;background:transparent;border:0;border-bottom:1px solid rgba(240,240,237,.35);border-radius:0;color:var(--ink);font:500 20px/1.4 Inter,system-ui,sans-serif;padding:10px 0;transition:border-color .2s}
+.field textarea{border:1px solid rgba(240,240,237,.35);border-radius:16px;padding:16px 18px;min-height:160px;resize:vertical}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--amber)}
+.field input::placeholder,.field textarea::placeholder{color:#6F6F6B}
+.opts{display:grid;gap:12px;margin-top:36px}
+.opt{position:relative;display:flex;align-items:center;gap:16px;min-height:66px;padding:16px 22px;border:1px solid rgba(240,240,237,.18);border-radius:16px;cursor:pointer;font-size:19px;line-height:1.35;transition:border-color .2s,background .2s,transform .2s}
+.opt:hover{border-color:rgba(240,240,237,.5)}
+.opt:active{transform:scale(.99)}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.opt::after{content:"";flex:none;margin-left:auto;width:22px;height:22px;border-radius:50%;border:1.5px solid rgba(240,240,237,.4);transition:all .2s}
+.opt.sel{border-color:var(--ink);background:rgba(240,240,237,.06)}
+.opt.sel::after{background:var(--amber);border-color:var(--amber);box-shadow:inset 0 0 0 4px var(--bg)}
+.opt:focus-within{outline:2px solid var(--amber);outline-offset:3px}
+.row-btns{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:36px}
+.back{background:none;border:0;color:var(--mute);font:600 13px Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;min-height:44px;padding:0 14px;cursor:pointer}
+.back:hover{color:var(--ink)}
+.btn[disabled]{opacity:.55;pointer-events:none}
+.err{color:#E3A35C;font-size:15px;margin-top:14px;min-height:1.5em}
+.step.fin h2 em{font-style:normal;color:var(--amber)}
+.note{margin-top:22px;padding:12px 16px;border:1px dashed rgba(185,133,59,.6);border-radius:12px;color:var(--mute);font-size:15px}
+.ap-privacy{width:100%;max-width:760px;margin:0 auto;padding:0 clamp(20px,4vw,48px) 32px;color:#8F8F8A;font-size:14px;line-height:1.6}
+.row-btns .btn{white-space:nowrap}
+@media(max-width:480px){.row-btns .btn{flex:1 1 auto}}
+</style>
+<div class="apply" id="apply" role="dialog" aria-modal="true" aria-label="Apply for ONST coaching" hidden>
+  <div class="ap-top"><span class="mark">ONST</span><button type="button" class="ap-close" id="apClose">Close</button></div>
+  <div class="ap-bar" aria-hidden="true"><i id="apBar"></i></div>
+  <form class="ap-body" id="apForm" novalidate>
+    <input type="checkbox" name="botcheck" id="apBot" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
+
+    <section class="step on" data-step="intro">
+      <h2 tabindex="-1">Apply for ONST coaching</h2>
+      <p class="q-sub">Five quick questions, about a minute. I read every application myself. If it's a fit, you'll hear from me on Instagram within 24 hours.</p>
+      <div class="row-btns"><button type="button" class="btn solid" data-next>Start <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+    </section>
+
+    <section class="step" data-step="details">
+      <h2 tabindex="-1">First, who am I talking to?</h2>
+      <div class="fields">
+        <div class="field"><label for="apName">First name</label><input id="apName" name="first_name" autocomplete="given-name" required></div>
+        <div class="field"><label for="apIg">Instagram handle</label><input id="apIg" name="instagram" placeholder="@yourhandle" autocapitalize="off" autocorrect="off" spellcheck="false" required></div>
+        <div class="field"><label for="apPhone">Phone <span>(optional)</span></label><input id="apPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel"></div>
+      </div>
+      <p class="err" aria-live="polite"></p>
+      <div class="row-btns"><button type="button" class="btn solid" data-next>Next</button><button type="button" class="back" data-back>Back</button></div>
+    </section>
+
+    <section class="step" data-step="age">
+      <h2 tabindex="-1">How old are you?</h2>
+      <div class="opts" role="radiogroup" aria-label="Age">
+        <label class="opt"><input type="radio" name="age" id="age1" value="Under 18">Under 18</label>
+        <label class="opt"><input type="radio" name="age" id="age2" value="18 to 24">18 to 24</label>
+        <label class="opt"><input type="radio" name="age" id="age3" value="25 to 30">25 to 30</label>
+        <label class="opt"><input type="radio" name="age" id="age4" value="31 or over">31 or over</label>
+      </div>
+      <p class="err" aria-live="polite"></p>
+      <div class="row-btns"><button type="button" class="btn line-btn" data-next>Next</button><button type="button" class="back" data-back>Back</button></div>
+    </section>
+
+    <section class="step" data-step="goal">
+      <h2 tabindex="-1">What's the main thing you want to change?</h2>
+      <div class="opts" role="radiogroup" aria-label="Main goal">
+        <label class="opt"><input type="radio" name="goal" id="goal1" value="Lose my first 10kg">Lose my first 10kg</label>
+        <label class="opt"><input type="radio" name="goal" id="goal2" value="Lose fat and build muscle">Lose fat and build muscle</label>
+        <label class="opt"><input type="radio" name="goal" id="goal3" value="Stop starting over and stay consistent">Stop starting over and stay consistent</label>
+        <label class="opt"><input type="radio" name="goal" id="goal4" value="Build discipline, confidence and direction">Build discipline, confidence and direction</label>
+      </div>
+      <p class="err" aria-live="polite"></p>
+      <div class="row-btns"><button type="button" class="btn line-btn" data-next>Next</button><button type="button" class="back" data-back>Back</button></div>
+    </section>
+
+    <section class="step" data-step="blocker">
+      <h2 tabindex="-1">What's got in the way before?</h2>
+      <p class="q-sub">Be honest. Work, food, motivation, not knowing what to do in the gym, starting over every few months. Whatever it is.</p>
+      <div class="fields"><div class="field"><label for="apBlock" class="sr">Your answer</label><textarea id="apBlock" name="blocker" maxlength="800" placeholder="Type here" required></textarea></div></div>
+      <p class="err" aria-live="polite"></p>
+      <div class="row-btns"><button type="button" class="btn solid" data-next>Next</button><button type="button" class="back" data-back>Back</button></div>
+    </section>
+
+    <section class="step" data-step="ready">
+      <h2 tabindex="-1">How ready are you to start?</h2>
+      <div class="opts" role="radiogroup" aria-label="How ready are you">
+        <label class="opt"><input type="radio" name="ready" id="ready1" value="Ready now">Ready now</label>
+        <label class="opt"><input type="radio" name="ready" id="ready2" value="Keen, but want to talk it through first">Keen, but want to talk it through first</label>
+        <label class="opt"><input type="radio" name="ready" id="ready3" value="Just looking for now">Just looking for now</label>
+      </div>
+      <p class="err" aria-live="polite"></p>
+      <div class="row-btns"><button type="button" class="btn solid" data-next data-submit>Send application</button><button type="button" class="back" data-back>Back</button></div>
+    </section>
+
+    <section class="step fin" data-step="done">
+      <h2 tabindex="-1">Got it, <em data-name>legend</em>.</h2>
+      <p class="q-sub">Your application is in. I read every one myself, and I'll message you on Instagram within 24 hours. Want to talk sooner? Grab a time for a call.</p>
+      <p class="note" data-preview hidden>Preview only: applications start sending once the page is live on your domain with your Web3Forms key added.</p>
+      <div class="row-btns"><a class="btn solid" href="https://calendly.com/onstcoaching/call">Book a call</a><button type="button" class="back" data-close>Back to site</button></div>
+    </section>
+
+    <section class="step fin" data-step="looking">
+      <h2 tabindex="-1">All good, <em data-name>legend</em>.</h2>
+      <p class="q-sub">No pressure. Follow along on Instagram, and message me whenever you're ready.</p>
+      <p class="note" data-preview hidden>Preview only: applications start sending once the page is live on your domain with your Web3Forms key added.</p>
+      <div class="row-btns"><a class="btn solid" href="https://instagram.com/onset.coach">Follow @onset.coach</a><button type="button" class="back" data-close>Back to site</button></div>
+    </section>
+
+    <section class="step fin" data-step="young">
+      <h2 tabindex="-1">ONST coaching is for 18 and over.</h2>
+      <p class="q-sub">Thanks for wanting in. Your application hasn't been sent. Follow along on Instagram for now, and come back when you're 18.</p>
+      <div class="row-btns"><a class="btn solid" href="https://instagram.com/onset.coach">Follow @onset.coach</a><button type="button" class="back" data-close>Back to site</button></div>
+    </section>
+
+    <section class="step fin" data-step="error">
+      <h2 tabindex="-1">That didn't send.</h2>
+      <p class="q-sub">Something went wrong on our end. Try again, or message me on Instagram and I'll take it from there.</p>
+      <div class="row-btns"><button type="button" class="btn solid" data-retry>Try again</button><a class="btn line-btn" href="https://ig.me/m/onset.coach">Message on Instagram</a></div>
+    </section>
+  </form>
+  <p class="ap-privacy">Your details and answers go straight to Ethan and are only used to get back to you about coaching.</p>
+</div>
+<script>
+{
+/* ===== BUILT-IN APPLICATION =====
+   Applications are emailed to you by Web3Forms (free).
+   1. Go to web3forms.com, enter your email under "Create Access Key".
+   2. Paste the key they email you between the quotes below. */
+const WEB3FORMS_KEY = "7faba55e-ae1f-4dc0-8491-ab56f488faa4";
+const AP=document.getElementById('apply'),apForm=document.getElementById('apForm'),apBar=document.getElementById('apBar');
+const apSteps=[...apForm.querySelectorAll('.step')],apOrder=['intro','details','age','goal','blocker','ready'];
+const live=!/claude|localhost|^$/.test(location.hostname);
+let apCur='intro',apOpener=null,ptr=false;
+const val=n=>{const el=apForm.elements[n];return el?(el.value||'').trim():''};
+const showStep=id=>{
+ apSteps.forEach(st=>st.classList.toggle('on',st.dataset.step===id));apCur=id;
+ const i=apOrder.indexOf(id);apBar.style.width=(i<0?100:i/(apOrder.length-1)*100)+'%';
+ AP.scrollTop=0;const h=apForm.querySelector('.step.on h2');setTimeout(()=>h&&h.focus({preventScroll:true}),60);
+};
+const openApply=from=>{apOpener=from||null;AP.hidden=false;document.documentElement.classList.add('lock');showStep(apCur==='intro'||apOrder.includes(apCur)?apCur:'intro')};
+const closeApply=()=>{AP.hidden=true;document.documentElement.classList.remove('lock');if(location.hash==='#apply'){try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}}apOpener&&apOpener.focus()};
+document.querySelectorAll('[data-apply]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();setMenu&&setMenu(false);openApply(a)}));
+document.getElementById('apClose').addEventListener('click',closeApply);
+apForm.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>{apReset();closeApply()}));
+const stepErr=(msg)=>{const e=apForm.querySelector('.step.on .err');if(e)e.textContent=msg||''};
+const checkStep=()=>{
+ if(apCur==='details'){if(!val('first_name'))return'Add your first name.';if(!val('instagram'))return'Add your Instagram handle so I can reply.'}
+ if(['age','goal','ready'].includes(apCur)&&!apForm.querySelector(`.step.on input:checked`))return'Pick one to keep going.';
+ if(apCur==='blocker'&&val('blocker').length<3)return'Write a line or two, even a short one.';
+ return'';
+};
+const nextStep=()=>{
+ const m=checkStep();stepErr(m);if(m)return;
+ if(apCur==='age'&&val('age')==='Under 18')return showStep('young');
+ if(apCur==='ready')return sendApp();
+ showStep(apOrder[apOrder.indexOf(apCur)+1]);
+};
+apForm.querySelectorAll('[data-next]').forEach(b=>b.addEventListener('click',nextStep));
+apForm.querySelectorAll('[data-back]').forEach(b=>b.addEventListener('click',()=>{stepErr('');const i=apOrder.indexOf(apCur);if(i>0)showStep(apOrder[i-1])}));
+apForm.addEventListener('pointerdown',()=>ptr=true,true);apForm.addEventListener('keydown',()=>ptr=false,true);
+apForm.querySelectorAll('.opt input').forEach(r=>r.addEventListener('change',()=>{
+ apForm.querySelectorAll(`input[name="${r.name}"]`).forEach(x=>x.closest('.opt').classList.toggle('sel',x.checked));
+ stepErr('');if(ptr&&apCur!=='ready')setTimeout(nextStep,320);
+}));
+apForm.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.tagName==='INPUT'){e.preventDefault();nextStep()}});
+const finish=()=>{
+ const nm=val('first_name')||'legend';apForm.querySelectorAll('[data-name]').forEach(x=>x.textContent=nm);
+ apForm.querySelectorAll('[data-preview]').forEach(x=>x.hidden=live);
+ showStep(val('ready')==='Just looking for now'?'looking':'done');
+};
+const sendApp=()=>{
+ if(document.getElementById('apBot').checked)return finish();
+ if(!live)return finish();
+ if(!WEB3FORMS_KEY)return showStep('error');
+ const btn=apForm.querySelector('[data-submit]');
+ btn.disabled=true;btn.textContent='Sending...';
+ const body={access_key:WEB3FORMS_KEY,subject:'New ONST application: '+val('first_name'),from_name:'ONST website',
+  'First name':val('first_name'),'Instagram':val('instagram'),'Phone':val('phone')||'Not given',
+  'Age':val('age'),'Main goal':val('goal'),"What's got in the way":val('blocker'),'How ready':val('ready')};
+ fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(body)})
+  .then(r=>r.json())
+  .then(j=>{if(!j||!j.success)throw new Error('not sent');finish()})
+  .catch(()=>showStep('error'))
+  .finally(()=>{btn.disabled=false;btn.textContent='Send application'});
+};
+apForm.querySelector('[data-retry]').addEventListener('click',sendApp);
+const apReset=()=>{if(!['done','looking','young'].includes(apCur))return;apForm.reset();apForm.querySelectorAll('.opt').forEach(o=>o.classList.remove('sel'));apCur='intro'};
+AP.addEventListener('keydown',e=>{
+ if(e.key==='Escape'){closeApply();return}
+ if(e.key!=='Tab')return;
+ const f=[...AP.querySelectorAll('button,a[href],input:not([type=hidden]):not([tabindex="-1"]),textarea')].filter(x=>x.offsetParent!==null);
+ if(!f.length)return;const first=f[0],last=f[f.length-1];
+ if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}
+});
+const hashOpen=()=>{if(location.hash==='#apply'&&AP.hidden)openApply()};
+addEventListener('hashchange',hashOpen);
+
+const words=["Training","Nutrition","Mindset","Discipline","Consistency","Confidence","Direction"];
+const run=words.map(w=>`<span>${w}</span><b>/</b>`).join('');
+document.getElementById('track').innerHTML=run+run;
+
+const get=[
+ ["A proper start","An intake form and a call before anything gets built. Your schedule, your food, your training history and what's got in the way before."],
+ ["Training built for you","A program for your gym, your level and your week, all in the app. Every session laid out, so you never walk in guessing."],
+ ["Nutrition your way","Similar meals most days for quicker results, or learn to track and fit in the food you like. Your call."],
+ ["Weekly check-ins, answered personally","One weigh-in and a few honest questions each week. Ethan reads and replies to every one, and adjusts your plan as you go."],
+ ["Mindset, every week","The discipline, confidence and consistency side of it, built into the coaching rather than tacked on at the end."],
+ ["Support between check-ins","Message when you're stuck, plus a private community of people putting in the same work."]
+];
+document.getElementById('get').innerHTML=get.map(([t,d],i)=>`<div class="row reveal" style="--d:${i%2}"><h3>${t}</h3><p>${d}</p></div>`).join('');
+
+const funds=[["8–9 hours","of sleep a night"],["Tracked","calories and macros"],["Stronger","progressive overload in the gym"],["1L per 25kg","of bodyweight in water"],["7–10k","steps a day"]];
+document.getElementById('funds').innerHTML=funds.map(([b,s],i)=>`<div class="fund reveal" style="--d:${i%2}"><b>${b}</b><span>${s}</span></div>`).join('');
+
+const steps=[["Apply","Fill in a short application or book a call. Tell us where you're at and what's got in the way."],["Talk","Your goals, your schedule, your food and your headspace. A straight answer on whether it's a fit."],["Plan","Training in the app, a nutrition setup you choose, and the mindset work that goes with it."],["Check in","Every week. One weigh-in, a few honest questions, a personal reply. Adjust and keep going."]];
+document.getElementById('steps').innerHTML=steps.map(([t,d],i)=>`<div class="pstep reveal" style="--d:${i}"><span class="node" aria-hidden="true"><i></i></span><h3>${t}</h3><p>${d}</p></div>`).join('');
+
+const faq=[
+ ["Do I need to live in Australia?","No. Coaching is fully online, so you can be anywhere."],
+ ["Do I have to give up the food I like?","No. We start with a few key habits. Once results show up, you learn to fit the food you love into your week."],
+ ["What does mindset coaching actually look like?","It's part of every week, not a separate add-on. Alongside training and nutrition, we work on the habits, discipline and confidence that decide whether progress lasts. It gets built the same way strength does: a bit at a time, with someone keeping you honest."],
+ ["Do you coach women?","Yes. ONST coaches women and men."],
+ ["How do check-ins work?","Once a week you send one weigh-in and answer a few questions about your week. Every check-in is read and answered personally."],
+ ["Can I stop anytime?","Yes. There's no lock-in contract, just one week's notice."]
+];
+document.getElementById('faqs').innerHTML=faq.map(([q,a],i)=>`<details class="reveal" style="--d:${i%3}"><summary>${q}</summary><p>${a}</p></details>`).join('');
+
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* philosophy words light up on scroll */
+const W=document.getElementById('words'),accent=new Set(["starting","over.","alone."]);
+W.innerHTML=W.textContent.trim().split(/\s+/).map(w=>`<span${accent.has(w)?' class="a"':''}>${w}</span>`).join(' ');
+const ws=[...W.children];
+const light=()=>{
+ if(calm){ws.forEach(s=>s.classList.add('lit'));return}
+ const r=W.getBoundingClientRect(),vh=innerHeight;
+ const p=Math.max(0,Math.min(1,(vh*.85-r.top)/(r.height+vh*.3)));
+ const n=Math.round(p*ws.length);
+ ws.forEach((s,i)=>s.classList.toggle('lit',i<n));
+};
+
+/* before / after slider */
+const cmp=document.getElementById('compare'),rng=document.getElementById('cmp');
+const setPos=v=>{v=Math.max(0,Math.min(100,v));cmp.style.setProperty('--pos',v+'%');rng.value=v};
+const fromX=x=>{const r=cmp.getBoundingClientRect();setPos((x-r.left)/r.width*100)};
+let drag=false;
+cmp.addEventListener('pointerdown',e=>{drag=true;cmp.setPointerCapture(e.pointerId);fromX(e.clientX)});
+cmp.addEventListener('pointermove',e=>{if(drag)fromX(e.clientX)});
+['pointerup','pointercancel'].forEach(t=>cmp.addEventListener(t,()=>drag=false));
+rng.addEventListener('input',()=>setPos(+rng.value));
+cmp.querySelectorAll('img').forEach(i=>{const hide=()=>i.remove();i.addEventListener('error',hide);if(i.complete&&!i.naturalWidth)hide()});
+const nudge=()=>{
+ if(calm)return;
+ let t0=null;const seq=[50,32,68,50],dur=[500,600,600];
+ const step=(i,ts)=>{if(t0===null)t0=ts;const k=Math.min(1,(ts-t0)/dur[i]),e=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;if(!drag)setPos(seq[i]+(seq[i+1]-seq[i])*e);if(k<1)requestAnimationFrame(s=>step(i,s));else if(i<2){t0=null;requestAnimationFrame(s=>step(i+1,s))}};
+ requestAnimationFrame(s=>step(0,s));
+};
+
+const count=el=>{
+ const end=+el.dataset.count,suf=el.dataset.suffix||'';
+ if(calm||!end)return;
+ const t0=performance.now(),dur=1600;
+ const tick=t=>{const k=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-k,3);el.textContent=Math.round(end*e)+suf;if(k<1)requestAnimationFrame(tick)};
+ requestAnimationFrame(tick);
+};
+const els=document.querySelectorAll('.reveal,.steps');
+if('IntersectionObserver' in window){
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);if(e.target.contains(cmp))setTimeout(nudge,700);io.unobserve(e.target)}}),{threshold:.15,rootMargin:'0px 0px -8% 0px'});
+ els.forEach(el=>io.observe(el));
+}else els.forEach(el=>el.classList.add('in'));
+window.__rv=true;
+requestAnimationFrame(()=>requestAnimationFrame(()=>document.body.classList.add('go')));
+
+/* nav, mobile menu, sticky bar */
+const nav=document.getElementById('nav'),btn=document.getElementById('menuBtn'),bar=document.getElementById('mbar'),hero=document.querySelector('.hero');
+const setMenu=o=>{nav.classList.toggle('open',o);btn.setAttribute('aria-expanded',o)};
+btn.addEventListener('click',()=>setMenu(!nav.classList.contains('open')));
+document.querySelectorAll('#drawer a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
+addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});
+const hImg=document.getElementById('heroImg');
+const onScroll=()=>{const y=scrollY;if(!calm&&y<innerHeight*1.2)hImg.style.translate=`0 ${y*.18}px`;nav.classList.toggle('on',y>24);bar.classList.toggle('show',y>hero.offsetHeight*.75);light()};
+addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',light);onScroll();
+hashOpen();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
